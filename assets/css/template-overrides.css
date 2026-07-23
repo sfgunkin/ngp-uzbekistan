@@ -1,21 +1,2 @@
 /* Template-specific additions on top of the vendored theme stylesheet (main.css).
    Kept separate so main.css stays an unmodified copy of the source theme. */
-
-.placeholder-logo {
-    width: auto;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.placeholder-logo span {
-    font-family: "e-UkraineHead", sans-serif;
-    font-weight: 700;
-    font-size: 16px;
-    color: #000;
-    white-space: nowrap;
-}
-
-.hero_banner.placeholder-bg {
-    background-image: linear-gradient(160deg, #eaf7ff 0%, #bfe6ff 40%, #6fc4ff 75%, #1f8fe0 100%);
-}
