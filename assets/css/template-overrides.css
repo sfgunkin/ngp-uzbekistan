@@ -1,6 +1,41 @@
 /* Template-specific additions on top of the vendored theme stylesheet (main.css).
    Kept separate so main.css stays an unmodified copy of the source theme. */
 
+/* Header logo: state emblem + vertical divider + wordmark */
+header .logo {
+    width: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+header .logo img {
+    display: block;
+}
+
+.logo_divider {
+    width: 1px;
+    height: 30px;
+    background: #000;
+    flex-shrink: 0;
+}
+
+/* Hero badge: wider box, B&W emblem beside the government name */
+.hero_banner .info {
+    width: 320px;
+}
+
+.hero_banner .info .info_gov {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hero_banner .info .info_gov img {
+    display: block;
+    flex-shrink: 0;
+}
+
 /* Quote carousel: larger quote text, smaller attribution line */
 .block-3-section-new .block3Slider .swiper-slide .block3Slider__text {
     font-size: 40px;
