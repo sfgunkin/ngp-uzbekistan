@@ -116,20 +116,20 @@ footer .footer_logo img {
    the state emblem. */
 .hero_banner .info {
     width: 320px;
-    height: 165px;
-    padding: 24px 36px;
+    height: 115px;
+    padding: 14px 36px;
     justify-content: center;
-    gap: 40px;
+    gap: 10px;
 }
 
 .hero_banner .info .info_wb {
     display: block;
     flex-shrink: 0;
     line-height: 0;
-    /* indent so THE WORLD BANK wordmark left-aligns with the
-       Government of Uzbekistan text (emblem 55.7px wide at 48px tall
-       + gap 12 = ~68px; wordmark starts ~31.5px into the scaled svg) */
-    margin-left: 36px;
+    /* indent so the WB globe centers on the emblem's vertical axis
+       (emblem center ~27.9px into the row; globe center ~14.2px into
+       the scaled svg) */
+    margin-left: 14px;
 }
 
 .hero_banner .info a.info_gov {

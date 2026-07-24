@@ -44,6 +44,7 @@ document.addEventListener('DOMContentLoaded', function() {
             spaceBetween: 40,
             slidesPerView: 1,
             autoHeight: true,
+            loop: true,
             breakpoints: {
                 320: {
                     slidesPerView: 1,
