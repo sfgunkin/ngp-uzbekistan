@@ -11,13 +11,34 @@ header .logo {
 
 header .logo img {
     display: block;
+    position: relative;
+    top: 3px;
 }
 
+/* Flag stripe divider, proportions and colors measured from the
+   uzbekistan.org logo: blue / red / white / red / green */
 .logo_divider {
-    width: 1px;
-    height: 30px;
-    background: #000;
+    width: 3px;
+    height: 40px;
+    background: linear-gradient(to bottom,
+        #3275D9 0%, #3275D9 26%,
+        #C70201 26%, #C70201 31%,
+        #FFFFFF 31%, #FFFFFF 64%,
+        #C70201 64%, #C70201 70%,
+        #027A02 70%, #027A02 100%);
     flex-shrink: 0;
+}
+
+footer .footer_logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+footer .footer_logo img {
+    display: block;
+    position: relative;
+    top: 3px;
 }
 
 /* Hero badge: wider box, B&W emblem beside the government name */
