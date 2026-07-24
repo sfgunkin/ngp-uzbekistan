@@ -38,9 +38,14 @@
 }
 
 @media (min-width: 769px) {
+    /* second line (plain h1 text) 40px; first line (<b>) stays 46px */
     .hero_banner h1 {
-        font-size: 46px;
+        font-size: 40px;
         line-height: 1.25;
+    }
+
+    .hero_banner h1 b {
+        font-size: 46px;
     }
 }
 
