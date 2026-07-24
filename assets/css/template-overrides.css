@@ -1,2 +1,26 @@
 /* Template-specific additions on top of the vendored theme stylesheet (main.css).
    Kept separate so main.css stays an unmodified copy of the source theme. */
+
+/* Quote carousel: larger quote text, smaller attribution line */
+.block-3-section-new .block3Slider .swiper-slide .block3Slider__text {
+    font-size: 40px;
+    line-height: 52px;
+}
+
+.block-3-section-new .block3Slider .swiper-slide .block3Slider__bottom .block3Slider__position {
+    font-size: 20px;
+    line-height: 27px;
+    letter-spacing: -0.5px;
+}
+
+@media (max-width: 768px) {
+    .block-3-section-new .block3Slider .swiper-slide .block3Slider__text {
+        font-size: 28px;
+        line-height: 38px;
+    }
+
+    .block-3-section-new .block3Slider .swiper-slide .block3Slider__bottom .block3Slider__position {
+        font-size: 16px;
+        line-height: 22px;
+    }
+}
