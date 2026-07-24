@@ -135,7 +135,7 @@ footer .footer_logo img {
 .hero_banner .info .info_wb svg {
     display: block;
     flex-shrink: 0;
-    margin: 0 4px;
+    margin: 0 8px; /* keeps the 56px icon column with the 40px globe */
 }
 
 .hero_banner .info a.info_gov {
