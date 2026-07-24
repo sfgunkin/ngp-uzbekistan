@@ -1,8 +1,20 @@
 /* Template-specific additions on top of the vendored theme stylesheet (main.css).
    Kept separate so main.css stays an unmodified copy of the source theme. */
 
+/* Hero headline: white with layered shadow for legibility over the photo */
+.hero_banner h1 {
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* Scenario cards: titles are words now, not short figures — size down */
+.block-6-section-new .block-6-section__row .block-6-section__item .block-6-section__item-title {
+    font-size: 36px;
+    line-height: 42px;
+}
+
 /* Header logo: state emblem + vertical divider + wordmark */
-header .logo {
+header .header_wrap .logo {
     width: auto;
     display: flex;
     align-items: center;
@@ -39,6 +51,30 @@ footer .footer_logo img {
     display: block;
     position: relative;
     top: 3px;
+}
+
+/* Small screens: compact logo so it clears the hamburger and CTA */
+@media (max-width: 700px) {
+    header .logo,
+    footer .footer_logo {
+        gap: 8px;
+    }
+
+    header .logo img,
+    footer .footer_logo img {
+        height: 30px;
+    }
+
+    .logo_divider {
+        height: 34px;
+        width: 2px;
+    }
+
+    header .logo span[style],
+    footer .footer_logo span[style] {
+        font-size: 14px !important;
+        line-height: 20px !important;
+    }
 }
 
 /* Hero badge: wider but shorter box, B&W emblem beside the government name */
