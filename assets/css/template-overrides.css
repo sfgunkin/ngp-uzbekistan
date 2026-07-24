@@ -122,14 +122,20 @@ footer .footer_logo img {
     gap: 10px;
 }
 
+/* WB row mirrors the government row: 56px icon column (globe centered
+   on the emblem's axis), text starting at the same x as the gov text */
 .hero_banner .info .info_wb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.hero_banner .info .info_wb svg {
     display: block;
     flex-shrink: 0;
-    line-height: 0;
-    /* indent so the WB globe centers on the emblem's vertical axis
-       (emblem center ~27.9px into the row; globe center ~14.2px into
-       the scaled svg) */
-    margin-left: 14px;
+    margin: 0 4px;
 }
 
 .hero_banner .info a.info_gov {
