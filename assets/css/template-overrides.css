@@ -19,7 +19,7 @@ header .logo img {
    uzbekistan.org logo: blue / red / white / red / green */
 .logo_divider {
     width: 3px;
-    height: 40px;
+    height: 50px;
     background: linear-gradient(to bottom,
         #3275D9 0%, #3275D9 26%,
         #C70201 26%, #C70201 31%,
@@ -41,9 +41,11 @@ footer .footer_logo img {
     top: 3px;
 }
 
-/* Hero badge: wider box, B&W emblem beside the government name */
+/* Hero badge: wider but shorter box, B&W emblem beside the government name */
 .hero_banner .info {
     width: 320px;
+    height: 150px;
+    padding: 24px 36px;
 }
 
 .hero_banner .info .info_gov {
@@ -55,6 +57,23 @@ footer .footer_logo img {
 .hero_banner .info .info_gov img {
     display: block;
     flex-shrink: 0;
+}
+
+/* "Developed by" card: emblem + Government of Uzbekistan row */
+.dev_by_row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.dev_by_row img {
+    display: block;
+    flex-shrink: 0;
+}
+
+.dev_by_row span {
+    font-weight: 600;
 }
 
 /* Quote carousel: larger quote text, smaller attribution line */
