@@ -88,9 +88,15 @@ footer .footer_logo img {
     gap: 22px;
 }
 
-.hero_banner .info > svg {
+.hero_banner .info .info_wb {
     display: block;
     flex-shrink: 0;
+    line-height: 0;
+}
+
+.hero_banner .info a.info_gov {
+    color: inherit;
+    text-decoration: none;
 }
 
 .hero_banner .info .info_gov {
