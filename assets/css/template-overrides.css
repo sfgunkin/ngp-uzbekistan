@@ -2,40 +2,6 @@
    Kept separate so main.css stays an unmodified copy of the source theme
    (single exception: loop:true in main.js). */
 
-/* WOFF2 replacements for the theme's OTF faces — same family/weight
-   declared after main.css, so these win and the OTFs are never fetched */
-@font-face {
-    font-family: "e-Ukraine";
-    font-style: normal;
-    src: url("../fonts/e-Ukraine-UltraLight.woff2") format("woff2");
-    font-weight: 200;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "e-Ukraine";
-    font-style: normal;
-    src: url("../fonts/e-Ukraine-Bold.woff2") format("woff2");
-    font-weight: 700;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "e-UkraineHead";
-    font-style: normal;
-    src: url("../fonts/e-UkraineHead-Medium.woff2") format("woff2");
-    font-weight: 500;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: "e-UkraineHead";
-    font-style: normal;
-    src: url("../fonts/e-UkraineHead-Bold.woff2") format("woff2");
-    font-weight: 700;
-    font-display: swap;
-}
-
 /* Hero background: WebP with JPEG fallback (moved from inline style) */
 .hero_banner {
     background-image: url("../img/tashkent-hero.jpg");
@@ -45,7 +11,7 @@
 
 /* Wordmark next to the emblem (header and footer) */
 .logo_wordmark {
-    font-family: "e-Ukraine", sans-serif;
+    font-family: "Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     font-weight: 700;
     font-size: 19px;
     line-height: 26px;
@@ -55,7 +21,7 @@
 
 /* Partner labels in the hero badge */
 .info_label {
-    font-family: "e-Ukraine", sans-serif;
+    font-family: "Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     font-weight: 700;
     font-size: 13px;
     line-height: 1.4;

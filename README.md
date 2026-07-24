@@ -9,13 +9,13 @@ a self-contained static page with Uzbekistan content.
 
 ```
 index.html                  the whole site (single page)
-assets/css/main.css         vendored theme stylesheet (unmodified)
+assets/css/main.css         vendored theme stylesheet (modified: e-Ukraine
+                            webfonts replaced with a system font stack)
 assets/css/template-overrides.css   all local styling on top of the theme
 assets/js/jquery-3.7.1.min.js, swiper.js   vendored libraries
 assets/js/main.js           vendored theme script (one change: loop:true)
 assets/js/site.js           site-specific behavior (back-to-top)
 assets/img/                 emblem, hero, portraits, favicons, OG image
-assets/fonts/               e-Ukraine family (woff/woff2)
 assets/documents/           the 8 NGP PDFs linked from the Resources section
 ```
 
