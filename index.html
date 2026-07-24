@@ -74,7 +74,7 @@
      style="background-image: url('assets/img/tashkent-uzbekistan-hero.jpeg');">
 	<div class="container">
 		<h1>
-			<b>From liberalization to discovery:</b> a New Growth Program for Uzbekistan’s second reform decade		</h1>
+			<b>From liberalization to discovery:</b> a New Growth Program for Uzbekistan’s second decade of reforms		</h1>
 
 		<div class="info">
             <a class="info_gov" href="https://gov.uz/en" target="_blank" rel="noopener">
@@ -190,7 +190,7 @@
                             <div class="block3Slider__bottom">
                                 <div class="block3Slider__position">
 		                            Jamshid Kuchkarov, Deputy Prime Minister of the Republic of Uzbekistan —<br>The Investor Uzbekistan interview, 2023                                </div>
-                                <!-- Photo: Wikimedia Commons, 'Jamshid Kuchkarov.jpg' -->
+                                <!-- Photo: World Bank Live experts page (live.worldbank.org) -->
                                 <div class="avatar-gradient-wrapper">
                                     <img src="assets/img/kuchkarov.jpg" class="block3Slider__image" alt="Jamshid Kuchkarov, Deputy Prime Minister of the Republic of Uzbekistan">
                                 </div>
@@ -735,6 +735,23 @@
             </div>
         </div>
 </footer>
+<button class="back_to_top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="black" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</button>
+
+<script>
+(function () {
+    var btn = document.querySelector('.back_to_top');
+    window.addEventListener('scroll', function () {
+        btn.classList.toggle('visible', window.scrollY > 600);
+    }, { passive: true });
+    btn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+})();
+</script>
 <script src="assets/js/jquery-3.7.1.min.js"></script>
 <script src="assets/js/swiper.js"></script>
 <script src="assets/js/main.js"></script>
