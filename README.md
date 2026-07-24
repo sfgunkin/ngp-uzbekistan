@@ -33,6 +33,20 @@ python -m http.server 8791
 # open http://localhost:8791/index.html
 ```
 
+## Tests
+
+```
+python -m pytest tests/ -q            # static + rendered checks (needs playwright + chromium)
+RUN_LIVE=1 python -m pytest tests/ -q # also smoke-tests the deployed site
+```
+
+Three layers: `test_static.py` parses the HTML/CSS (asset integrity, meta
+tags, accessibility attributes, content invariants); `test_rendered.py`
+drives headless Chromium against a local server (console errors, headline
+styling, carousel loop, back-to-top, anchor scrolling, badge geometry,
+mobile header clearance); `test_live.py` checks the deployed site is up
+and the removed PDFs stay gone.
+
 ## Deploy
 
 Any static host (nginx, GitHub Pages, Netlify, S3+CloudFront): serve the
