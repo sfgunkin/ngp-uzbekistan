@@ -16,7 +16,14 @@ assets/js/jquery-3.7.1.min.js, swiper.js   vendored libraries
 assets/js/main.js           vendored theme script (one change: loop:true)
 assets/js/site.js           site-specific behavior (back-to-top)
 assets/img/                 emblem, hero, portraits, favicons, OG image
-assets/documents/           the 8 NGP PDFs linked from the Resources section
+```
+
+The Resources section lists the NGP documents by title only. The PDFs are
+deliberately NOT in this public repo (drafts, not for circulation); local
+copies live in `..\Site_PDFs\`, regenerable from the source DOCX/PPTX files
+in the parent folder via Word/PowerPoint export.
+
+```
 ```
 
 ## Run locally
