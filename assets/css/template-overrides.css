@@ -77,11 +77,20 @@ footer .footer_logo img {
     }
 }
 
-/* Hero badge: wider but shorter box, B&W emblem beside the government name */
+/* Hero badge: wider but shorter box, B&W emblem beside the government name.
+   Both rows centered vertically with even spacing; WB logo sized to match
+   the state emblem. */
 .hero_banner .info {
     width: 320px;
-    height: 150px;
+    height: 180px;
     padding: 24px 36px;
+    justify-content: center;
+    gap: 22px;
+}
+
+.hero_banner .info > svg {
+    display: block;
+    flex-shrink: 0;
 }
 
 .hero_banner .info .info_gov {
